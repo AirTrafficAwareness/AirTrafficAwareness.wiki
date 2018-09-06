@@ -8,17 +8,19 @@ Tonderai Kambarami, Merwan Abdelmajeed, Cameron Knight, Christian Skinner
 
 ## Motivation & Objective:
 The Federal Aviation Administration (FAA)  is requiring all aircraft in the USA to include a Traffic Collision Avoidance System (TCAS) using ADS-B/Mode-S signals by 2020. Using open source ADS-B Input data we would create a moving airspace which represents an aircraft on a flight plan. The system would calculate flight paths of other aircrafts within a predetermined watch radius. Following the RFP provided to us for this project by the client (Raj) the guidelines are as follows:
-1)      Become knowledgeable on the open source ADS-B IN project for Raspberry Pi (Dump 1090)
-2)      Build an ADS-B ground station
-3)      Provide a way to emulate (input) a flight (vector, altitude, air speed, position)
-a.       Code would inject flight data into the Dump1090 data to emulate an aircraft’s data and periodically update it according to parameters that are input.
-4)      Display “fake” flight along with other traffic
-5)      Display “fake” flight with aircraft’s airspace zone (color coded rings)
-6)      Develop code that takes ADS-B data and identifies those flights that present a hazard to the user’s flight
-a.       Enter parameter’s for watch/warn/danger (distance, airspace separation)
-b.       Display three rings for watch/warn/danger (blue tint, yellow tint, red tint circles)
-c.       Flash aircraft that are in the yellow/red zone
-7)      Develop code that tracks and determines potential collisions with other flights and flash or otherwise alert “danger” conditions (i.e. another flight may be in the watch zone but on a flight path directly on line with user’s aircraft, it would be flagged as a danger)
+
+1) Become knowledgeable on the open source ADS-B IN project for Raspberry Pi (Dump 1090)
+2) Build an ADS-B ground station
+3) Provide a way to emulate (input) a flight (vector, altitude, air speed, position)
+   a. Code would inject flight data into the Dump1090 data to emulate an aircraft’s data and periodically update 
+      it according to parameters that are input.
+4) Display “fake” flight along with other traffic
+5) Display “fake” flight with aircraft’s airspace zone (color coded rings)
+6) Develop code that takes ADS-B data and identifies those flights that present a hazard to the user’s flight
+   a. Enter parameter’s for watch/warn/danger (distance, airspace separation)
+   b. Display three rings for watch/warn/danger (blue tint, yellow tint, red tint circles)
+   c. Flash aircraft that are in the yellow/red zone
+7) Develop code that tracks and determines potential collisions with other flights and flash or otherwise alert “danger” conditions (i.e. another flight may be in the watch zone but on a flight path directly on line with user’s aircraft, it would be flagged as a danger)
 
 ## Significance:
 As stated before, the FAA is requiring all US based aircrafts to include a TCAS system able to operate through ADS-B and Mode S signals. This system has yet to be designed, creating a potentially large market for an updated TCAS system.
