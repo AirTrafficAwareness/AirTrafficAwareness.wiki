@@ -41,6 +41,7 @@ https://en.wikipedia.org/wiki/Traffic_collision_avoidance_system
 Our prioritized features are to determine potential collisions with other and warn the user based on which zone they’re in (watch, warn, and danger). This will be an iOS application used with an ADS-B ground station. During our first increment, we expect to have the ground station sending and receiving data successfully, have a skeletal iOS platform able to run on and iOS device, and have a basic UI layout displayed. 
 Below is the screen shot increment 1.
 
+![Team Increment 1](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Screen%20Shot%202018-09-05%20at%2010.50.11%20PM.png)
 
 ## Schedule for Increment 1 – ends 9/28:
 For all, Unit test design and testing is TBD after the first increment. This increment is for project setup and most of the development will be in increment 2 and 3.
@@ -48,12 +49,17 @@ For all, Unit test design and testing is TBD after the first increment. This inc
 ## Tandi & Merwan: 
 They are working in conjuction with each other to build the ADS-B groundstation receiver and to be able to decode the data in a useful and meaningful way for us to use later on.  This is needed because without the receiver, we wouldn’t be able to simulate the flights in real time. The design is based off of this tutorial, https://flightaware.com/adsb/piaware/build. 
 
+![Merwan & Tandi Increment 1](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Screen%20Shot%202018-09-05%20at%2010.50.43%20PM.png)
+
 ## Cameron: 
 He is working on creating the UI wireframe and the UI wireframe and UI mockup/prototype for the project. This will be used to reference when we officially start creating the UI. We will have a solid idea of what the project UI should look like so UI development proceeds smoothly.
+
+![Cameron Increment 1](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Screen%20Shot%202018-09-05%20at%2010.50.49%20PM.png)
 
 ## Christian: 
 He is working on becoming knowledgeable on the project/requirements, ADS-B systems, and aviation terminology to be able to discuss the project in deep detail, know the exact requirements needed, and to inform the rest of the team on the knowledge. This will be used to keep the project running on track and to have intelligent conversations with the client and other interested parties. He will also work on getting the iOS skeletal project up and running on an iOS device so development can start after the first increment.  
 
+![Christian Increment 1](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Screen%20Shot%202018-09-05%20at%2010.50.27%20PM.png)
 
 ## Increment 2 – ends 10/26: 
 During this increment we plan to have the flight emulated successfully and rendering to the screen while displaying the other aircrafts in flight as well. The stories/issues for the team are TBD whenever increment 1 ends.
@@ -64,4 +70,4 @@ During this increment we plan to display the 3 hazard rings for the user’s air
 ## Burndown chart: 
 No chart is available because this Is the beginning of the project. No milestones/issues have been closed, therefore, no valid chart is available. 
 
-
+![Burndown chart](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Screen%20Shot%202018-09-05%20at%2010.51.05%20PM.png)
