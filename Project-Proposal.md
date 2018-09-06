@@ -2,7 +2,9 @@
 # Project Preposal
 
 Traffic Collision Avoidance System
+
 Team 11
+
 Tonderai Kambarami, Merwan Abdelmajeed, Cameron Knight, Christian Skinner
 
 
