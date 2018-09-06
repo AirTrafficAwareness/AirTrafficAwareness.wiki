@@ -12,8 +12,8 @@ The Federal Aviation Administration (FAA)  is requiring all aircraft in the USA 
 1) Become knowledgeable on the open source ADS-B IN project for Raspberry Pi (Dump 1090)
 2) Build an ADS-B ground station
 3) Provide a way to emulate (input) a flight (vector, altitude, air speed, position)
-   a. Code would inject flight data into the Dump1090 data to emulate an aircraft’s data and periodically update 
-      it according to parameters that are input.
+   a. Code would inject flight data into the Dump1090 data to emulate an aircraft’s data and periodically 
+      update it according to parameters that are input.
 4) Display “fake” flight along with other traffic
 5) Display “fake” flight with aircraft’s airspace zone (color coded rings)
 6) Develop code that takes ADS-B data and identifies those flights that present a hazard to the user’s flight
