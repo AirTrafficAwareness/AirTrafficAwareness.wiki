@@ -9,11 +9,11 @@ Automatic Dependent Surveillance - Broadcast
 This specific TCAS system uses satellite navigation which will automate receiving the data of other aircrafts for situational awareness to allow self-separation(2). ADS-B systems have two services, an _out_ and _in_ service. The ADS-B out service will send data about the aircraft, via transmitters to ground-stations(3) to be consumed by other aircrafts. The ADS-B in service will receive and consume the data sent out by the other aircrafts within a certain amount of nautical miles based off the ADS-B antenna.  
 
 ### Pros
-Removes human error
-Self-separation
-Weather display in real time
-Runway incursion reduction
-Shows runway occupancy.
+* Removes human error
+* Self-separation
+* Weather display in real time
+* Runway incursion reduction
+* Shows runway occupancy.
 
 ### Con
 Security issues with spoofing ADS-B messages.
