@@ -106,15 +106,15 @@ There will be ground stations that will either send real data or simulated data 
 	
 	**Estimated Time**: 10 hours?
 	
- - **Cameron Knight **
+ - **Cameron Knight**
 
-	**Work Completed:**
+	**Work Completed:** Created initial design documents (wireframe, mockup, and UML diagrams).
 
-	**Time Taken:**
+	**Time Taken:** 4 hours
 
-	**Work to be Completed:**
+	**Work to be Completed:** Begin prototype development based on feedback from designs.
 
-	**Estimated Time:**
+	**Estimated Time:** 8 hours
 
  - **Christian Skinner**
  
