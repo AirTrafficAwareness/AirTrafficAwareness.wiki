@@ -66,7 +66,7 @@ During this increment we plan to display the 3 hazard rings for the user’s air
 
 ### Burndown chart: 
 
-No chart is available because this Is the beginning of the project. No milestones/issues have been closed, therefore, no valid chart is available. 
+No chart is available because this Is the beginning of the project. The list of completed milestones can be found below:
 
 [[https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Milestones.PNG]]
 
