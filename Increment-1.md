@@ -149,11 +149,15 @@ Implement Unit tests
 
 	**Work Completed:**
 
-	**Time Taken:**
+	 - Assembled the components of the ground station, installed linux operating system and    Dump1090 software. 
+	 - Built a simple java code to extract the data
+	 - For more details, check the following file: https://github.com/clszz6/CS551_Project_11/tree/master/Dump1090
 
-	**Work to be Completed:**
+	**Time Taken:** 5 hours
 
-	**Estimated Time:**
+	**Work to be Completed:** Build an API to produce a usable data for the engine. 
+
+	**Estimated Time:** 8 hours 
 
 ### Issues and Concerns:
 
