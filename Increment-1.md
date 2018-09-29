@@ -85,6 +85,8 @@ We will be using Flight Aware’s API the FlightXML2.0. This package allows for 
 
 ### Detail Design of Features:
 
+![Wireframe](https://raw.githubusercontent.com/clszz6/CS551_Project_11/master/UI%20Design/Wireframe%402x.png)
+
 ### Testing:
 
 There hasn’t been any unit tests implemented in yet because the majority of increment 1 effort was spent for setting up the ground stations.
