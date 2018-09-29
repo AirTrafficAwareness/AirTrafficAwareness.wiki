@@ -114,13 +114,17 @@ We will be using Flight Aware’s API the FlightXML2.0. This package allows for 
  - **Christian Skinner**
  
 	**Work Completed:**
-
+Finished setting up base ionic app that will be used for both android and ios mobile devices.
+Finished wiki doc for terminology.
 	**Time Taken:**
-
+5 hours
 	**Work to be Completed:**
-
+Plan to create TCAS engine framework 
+Send json up to front end for real time rendering
+Implement Trajectory formulas for personal aircraft and surrounding aircrafts
+Implement Unit tests
 	**Estimated Time:**
-	
+20 hours
  - **Merwan Abdelmajeed**
 
 	**Work Completed:**
@@ -133,7 +137,8 @@ We will be using Flight Aware’s API the FlightXML2.0. This package allows for 
 
 ### Issues and Concerns:
 
-The biggest issue we will have is making sure the simulation behaves how the application would in live flight. The API’s for the simulation and Live flight are different (PyModeS vs FlightXML) and will require specialized components for each to be compatible with our application. The good thing is that for the application to run we will only need to pull minimal data (Position data is the minimum requirement) which can be easily accessed with both APIs. We will ignore the hardware component for the time being and will run with the assumption that the aircraft will have a ground station (ADS-B Out receiver) already installed.
+The biggest issue we will have is making sure the simulation behaves how the application would in live flight. The API’s for the simulation and Live flight are different (PyModeS vs FlightXML) and will require specialized components for each to be compatible with our application. The good thing is that for the application to run we will only need to pull minimal data (Position data is the minimum requirement) which can be easily accessed with both APIs. We will ignore the hardware component for the time being and will run with the assumption that the aircraft will have a ground station (ADS-B Out receiver) already installed. Another issue that we have is 
+Knowing the certainty of the ground stations staying up, we lose signal, the application will be useless.
 
 
 ## Bibliography 
