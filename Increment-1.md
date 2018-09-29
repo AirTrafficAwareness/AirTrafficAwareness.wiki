@@ -87,7 +87,7 @@ We will be using Flight Aware’s API the FlightXML2.0. This package allows for 
 
 #### Class Diagram
 
-![Class Diagram](https://raw.githubusercontent.com/clszz6/CS551_Project_11/master/UI%20Design/Class.svg)
+![Class Diagram](https://raw.githubusercontent.com/clszz6/CS551_Project_11/master/UI%20Design/Class.png)
 
 #### Sequence
 
