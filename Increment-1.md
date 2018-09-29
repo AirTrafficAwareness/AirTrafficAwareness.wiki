@@ -128,19 +128,20 @@ There will be ground stations that will either send real data or simulated data 
 	**Estimated Time:** 8 hours
 
  - **Christian Skinner**
- 
+
 	**Work Completed:**
-Finished setting up base ionic app that will be used for both android and ios mobile devices.
-Finished wiki doc for terminology.
+
+	 - Finished setting up base ionic app that will be used for both android and ios mobile devices.
+	 - Finished wiki doc for terminology.
 
 	**Time Taken:**
 5 hours
 
 	**Work to be Completed:**
-Plan to create TCAS engine framework 
-Send json up to front end for real time rendering
-Implement Trajectory formulas for personal aircraft and surrounding aircrafts
-Implement Unit tests
+	 - Plan to create TCAS engine framework 
+	 - Send json up to front end for real time rendering
+	 - Implement Trajectory formulas for personal aircraft and surrounding aircrafts
+	 - Implement Unit tests
 
 	**Estimated Time:**
 20 hours
