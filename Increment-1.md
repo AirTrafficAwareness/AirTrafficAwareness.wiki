@@ -81,7 +81,17 @@ We will be using Flight Aware’s API the FlightXML2.0. This package allows for 
 
 ### Detail Design of Features:
 
+#### Wireframe
+
 ![Wireframe](https://raw.githubusercontent.com/clszz6/CS551_Project_11/master/UI%20Design/Wireframe%402x.png)
+
+#### Class Diagram
+
+![Class Diagram](https://raw.githubusercontent.com/clszz6/CS551_Project_11/master/UI%20Design/Class.svg)
+
+#### Sequence
+
+Sequence cannot be determined at this point. Additional data needs to be procured before a valid sequence can be estimated.
 
 ### Testing:
 
