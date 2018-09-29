@@ -54,6 +54,7 @@ Cameron will be working on determining the architecture of the application. User
 
 He will be working on finding/deriving the necessary equations needed to transform the raw data for the application. These equations will be used to determine flight risk areas based on speed and heading, as well as determine whether collisions are imminent based on flight data. He will also be working on providing the data in a meaningful way for the front end to use.
 
+[[https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/ZenHub_Increment1.PNG]]
 
 ### Increment 2 – ends 10/26: 
 
@@ -67,7 +68,7 @@ During this increment we plan to display the 3 hazard rings for the user’s air
 
 No chart is available because this Is the beginning of the project. No milestones/issues have been closed, therefore, no valid chart is available. 
 
-ADD ZENHUB SCREENSHOT
+[[https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Milestones.PNG]]
 
 
 ## First Increment Report
