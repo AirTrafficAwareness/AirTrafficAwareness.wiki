@@ -38,13 +38,14 @@ Our prioritized features are to determine potential collisions with other aircra
 
 ADD ZENHUB SCREENSHOT
 
-###Schedule for Increment 1 – ends 9/28:
+### Schedule for Increment 1 – ends 9/28:
 
 Unit test design and testing is TBD after increment 2. This increment will be focused on turning raw data into the required metrics needed for the application UI. As well as application Architecture
 
 #### Tondi & Merwan: 
 
 Tondi will be focusing using the FlightXML2.0 API to create a simulated flight path usable for the simulation, while Merwan will focus on using the PyModeS API to use within the application. The goal is to be able to mirror the data and format of the data pulled from both APIs so that they will be both compatible with the application (for simulation and live mode). They both will also work on feeding the simple data for the application (flight position, direction, orientation) and determine what the scope of data being fed to the application will be.
+
 ADD ZENHUB SCREENSHOT
 
 #### Cameron: 
