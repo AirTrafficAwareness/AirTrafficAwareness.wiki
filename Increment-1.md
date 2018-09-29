@@ -56,7 +56,7 @@ ADD ZENHUB SCREENSHOT
 
 #### Christian: 
 
-He will be working on finding/deriving the necessary equations needed to transform the raw data for the application. These equations will be used to determine flight risk areas based on speed and heading, as well as determine whether collisions are imminent based on flight data. ADD MORE
+He will be working on finding/deriving the necessary equations needed to transform the raw data for the application. These equations will be used to determine flight risk areas based on speed and heading, as well as determine whether collisions are imminent based on flight data. He will also be working on providing the data in a meaningful way for the front end to use.
 
 ADD ZENHUB SCREENSHOT
 
