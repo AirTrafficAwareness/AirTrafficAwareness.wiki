@@ -36,7 +36,6 @@ We have decided to create a hybrid application through ionic. This allows for mo
 
 Our prioritized features are to determine potential collisions with other aircrafts and warn the user based on which zone they’re in (watch, warn, and danger). This will be an hybrid app used with an ADS-B ground station and potentially any ADSB-Out receiver . During the first interval we successfully built two Ground Stations and have pulled useful flight data from the Ground Station and the Flight Aware API for processing. We will now be building a hybrid app through Ionic as opposed to a stand alone iOS app.
 
-ADD ZENHUB SCREENSHOT
 
 ### Schedule for Increment 1 – ends 9/28:
 
@@ -46,19 +45,16 @@ Unit test design and testing is TBD after increment 2. This increment will be fo
 
 Tondi will be focusing using the FlightXML2.0 API to create a simulated flight path usable for the simulation, while Merwan will focus on using the PyModeS API to use within the application. The goal is to be able to mirror the data and format of the data pulled from both APIs so that they will be both compatible with the application (for simulation and live mode). They both will also work on feeding the simple data for the application (flight position, direction, orientation) and determine what the scope of data being fed to the application will be.
 
-ADD ZENHUB SCREENSHOT
 
 #### Cameron: 
 
 Cameron will be working on determining the architecture of the application. ADD MORE
 
-ADD ZENHUB SCREENSHOT
 
 #### Christian: 
 
 He will be working on finding/deriving the necessary equations needed to transform the raw data for the application. These equations will be used to determine flight risk areas based on speed and heading, as well as determine whether collisions are imminent based on flight data. He will also be working on providing the data in a meaningful way for the front end to use.
 
-ADD ZENHUB SCREENSHOT
 
 ### Increment 2 – ends 10/26: 
 
