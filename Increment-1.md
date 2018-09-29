@@ -52,7 +52,7 @@ Cameron will be working on determining the architecture of the application. User
 
 #### Christian: 
 
-He will be working on finding/deriving the necessary equations needed to transform the raw data for the application. These equations will be used to determine flight risk areas based on speed and heading, as well as determine whether collisions are imminent based on flight data. He will also be working on providing the data in a meaningful way for the front end to use.
+He will be working on finding/deriving the necessary equations needed to transform the raw data for the application. These equations will be used to determine flight risk areas based on speed and heading, as well as determine whether collisions are imminent based on flight data. He will also be working on providing the data in a meaningful way for the front end to use as well as implementing some much needed unit tests for the engine.
 
 [[https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/ZenHub_Increment1.PNG]]
 
