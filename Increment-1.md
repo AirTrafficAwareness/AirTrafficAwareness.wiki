@@ -48,8 +48,7 @@ Tondi will be focusing using the FlightXML2.0 API to create a simulated flight p
 
 #### Cameron: 
 
-Cameron will be working on determining the architecture of the application. ADD MORE
-
+Cameron will be working on determining the architecture of the application. User Interface Design will continue with a working prototype. The prototype should allow for rapid changes in the UI for quick feedback. The prototype will be used for usability and affordance acceptance testing.
 
 #### Christian: 
 
