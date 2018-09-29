@@ -87,7 +87,15 @@ We will be using Flight Aware’s API the FlightXML2.0. This package allows for 
 
 ### Testing:
 
+There hasn’t been any unit tests implemented in yet because the majority of increment 1 effort was spent for setting up the ground stations.
+For the project, there are going to be unit test all throughout. For the front end to make sure that the rendering of the graphics is accurate. The engine will have unit testing to make sure the calculations are nothing but perfect.
+The unit testing frameworks we are thinking about using are Jasmine and Karma.
+
 ### Implementation:
+
+The project will be a hybrid application used for both android and ios mobile devices. We are going with the ionic framework because it is open sourced and it quickly growing meaning there will be a lot of resources to help us through the project.
+There will be ground stations that will either send real data or simulated data which will then be read into the engine and then and transferred to the front end. We are also thinking to use a MVC or an MVP for the architecture.
+
 
 ### Project Management
 
@@ -116,15 +124,19 @@ We will be using Flight Aware’s API the FlightXML2.0. This package allows for 
 	**Work Completed:**
 Finished setting up base ionic app that will be used for both android and ios mobile devices.
 Finished wiki doc for terminology.
+
 	**Time Taken:**
 5 hours
+
 	**Work to be Completed:**
 Plan to create TCAS engine framework 
 Send json up to front end for real time rendering
 Implement Trajectory formulas for personal aircraft and surrounding aircrafts
 Implement Unit tests
+
 	**Estimated Time:**
 20 hours
+
  - **Merwan Abdelmajeed**
 
 	**Work Completed:**
