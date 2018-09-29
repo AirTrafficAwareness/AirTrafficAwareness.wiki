@@ -7,6 +7,6 @@ Because most pilots fly with their phones, we are creating an iOS based TCAS app
 
 The functionality of the application will contain 2 services. A realtime simulation of a flight and also a viable functional TCAS system for the user.
 
-# iOS App Design 
+# Mobile App Design 
 
 # ADS-B Design
