@@ -1,0 +1,12 @@
+# Project Increment 2
+
+## Traffic Collision Avoidance System
+### Team 11 - Tonderai Kambarami, Merwan Abdelmajeed, Cameron Knight, Christian Skinner
+
+### Simulation
+### Collecting input data
+To collect input datasets for testing the application, we needed to use the API provided by FlightAware, FlightXML2.0. This API allows for us to pull real time data from all airplanes within the United States and other aeronautical metrics. Using the SearchByBirdsEye endpoint, we created a search query to GET request live ADBS data from all moving aircrafts within a determined 3-dimensional area in JSON format. Using spatial geometry, we were able to plot dummy flight routes nearby Newark (EWR) and Los Angeles (LAX) airport. At the same time, we created a dummy airplane which was on the dummy flight route and inserted it into the ABDS data during collection. We reformatted the JSON to emulate what the 1090-dump data looks like so that the server can interpret both subsets of data without major modification. 
+### Datasets
+We collected 5 sets of data, each with a refresh rate of 1Hz and a 5 minute flight path. All flight plans have a constant heading, speed and altitude for simplicity, if need be at a later date we can simulate a more complicated flight plan (Take-off or Landing in around an airport for example). The flight plans can be split into 3 categories, slow, regular and fast. There are 2 fast flight plans (above 800 mph), 2 regular flight plans (between 300 and 800 mph) and 1 slow flight plan (below 300 mph). This gives up options and allows for a more robust testing dataset for fine tuning the engine and proof of concept. 
+### Server
+The data was collected using a python script and saved to 5 separate files in JSON format. Where each JSON array holds x number of airplane objects depending on how many airplanes were in the area at time of collection. The reason why we don’t pull live data for each test is because making calls to the FlightAware API is not free, and we have a budget. On the server we include typescript file SimulationConstructor.ts which is a Simulation class that extends the airplaneProtocol class. The Simulation class opens the Test Case JSON file and iterates through the list of JSON arrays, returning them in order one by one every time the onRecievedData method is called. This passes the JSON array of airplanes to the engine to be processed.
