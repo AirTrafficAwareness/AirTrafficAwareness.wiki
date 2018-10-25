@@ -46,15 +46,10 @@ Unit test design and testing is TBD after increment 2. This increment will be fo
 #### Christian: 
 
 
-[[https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/ZenHub_Increment1.PNG]]
-
 ### Burndown chart: 
 
-No chart is available because this Is the beginning of the project. The list of completed milestones can be found below:
-
-[[https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Milestones.PNG]]
 ## Second Increment Report
-### Simulation
+### Simulation:
 
 #### Collecting input data
 To collect input datasets for testing the application and proof of concept, we needed to use the API provided by FlightAware, FlightXML2.0. This API allows for us to pull real time data from all airplanes within the United States and other aeronautical metrics. Using the SearchByBirdsEye endpoint, we created a search query to GET request live ADBS data from all moving aircrafts within a determined 3-dimensional area in JSON format. Using spatial geometry, we were able to plot dummy flight routes nearby Newark (EWR) and Los Angeles (LAX) airport. At the same time, we created a dummy airplane which was on the dummy flight route and inserted it into the ABDS data during collection. We reformatted the JSON to emulate what the 1090-dump data looks like so that the server can interpret both subsets of data without major modification. 
