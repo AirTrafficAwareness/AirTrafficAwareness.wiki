@@ -1,9 +1,11 @@
 # Project Increment 2
 
 ## Traffic Collision Avoidance System
+
 ### Team 11 - Tonderai Kambarami, Merwan Abdelmajeed, Cameron Knight, Christian Skinner
 
 ### Simulation
+
 ### Collecting input data
 To collect input datasets for testing the application and proof of concept, we needed to use the API provided by FlightAware, FlightXML2.0. This API allows for us to pull real time data from all airplanes within the United States and other aeronautical metrics. Using the SearchByBirdsEye endpoint, we created a search query to GET request live ADBS data from all moving aircrafts within a determined 3-dimensional area in JSON format. Using spatial geometry, we were able to plot dummy flight routes nearby Newark (EWR) and Los Angeles (LAX) airport. At the same time, we created a dummy airplane which was on the dummy flight route and inserted it into the ABDS data during collection. We reformatted the JSON to emulate what the 1090-dump data looks like so that the server can interpret both subsets of data without major modification. 
 ### Datasets
