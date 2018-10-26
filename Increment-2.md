@@ -69,13 +69,13 @@ We will be using Flight Aware’s API the FlightXML2.0. This package allows for 
 
 
 #### Class Diagram
-
+![class diagram](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/class%20diagram.png)
 
 
 #### Sequence
 
 
-### Testing:
+### Testing: We will be using mocha tests to test that the functionality of the application is right. 
 
 ### Implementation:
 
@@ -103,13 +103,13 @@ There will be ground stations that will either send real data or simulated data 
 
  - **Christian Skinner**
 
-	**Work Completed:**
+	**Work Completed:** Created engine for processing the data coming in. Currently gathers distances the airplanes are from the users airplane. First failed implementation was a KD Graph for gathering the distances/ location to map to pixel/ zone the plane is flying in, It was a little to complex to implement although time complexity is O(log)n which scales very nicely. With more thought, realized simplicity is better right now so it was moved to using the haversine formula O(n) to get the distances between 2 points (latlong). Researched/uncompleted mapping latlong to pixel.
 
-	**Time Taken:**
+	**Time Taken:** 15 hours
 
-	**Work to be Completed:**
+	**Work to be Completed:** Finish up mapping latlong to pixels, Start/Finish Predictive crash's and crash avoidance for the system. Add mocha unit tests for the engine to prove functionality is correct.
 
-	**Estimated Time:**
+	**Estimated Time:** 20-30 hours
 
  - **Merwan Abdelmajeed**
 
@@ -121,7 +121,7 @@ There will be ground stations that will either send real data or simulated data 
 
 	**Estimated Time:** 
 
-### Issues and Concerns:
+### Issues and Concerns: We might not be able to test the application in real time with a real flight.
 
 
 
