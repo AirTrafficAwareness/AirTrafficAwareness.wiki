@@ -123,9 +123,9 @@ There will be ground stations that will either send real data or simulated data 
 
  - **Merwan Abdelmajeed**
 
-	**Work Completed:**
+	**Work Completed:** Created an api to receive live aircraft data from Dump1090 running inside ADS-B ground station, process the signals and produces usable JSON and send it to the engine for further processing.  
 
-	**Time Taken:**
+	**Time Taken:** ~ 8 Hours 
 
 	**Work to be Completed:** 
 
