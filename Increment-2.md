@@ -87,19 +87,29 @@ There will be ground stations that will either send real data or simulated data 
  - **Tonderai Kambarami**
 
 	**Work Completed:** Created 5 dummy flight plans and collected simulation input data points. Created the server side component which reads the simulation data from file and sends the json airplane objects to the engine in sequence. 
+
 	**Time Taken:** 7 hours 
 
 	**Work to be Completed**: 
+
 	**Estimated Time**: 
 	
  - **Cameron Knight**
 
-	**Work Completed:** 
-	**Time Taken:**
+	**Work Completed:**
+	- Built working client side prototype. Added to existing Ionic app, uses SVG for graphics and MouseEvents to simulate flight paths.
+	- Created framework for server components. TypeScript driven NodeJS server, uses ExpressJS and WebSockets for client communication.
+	- Designed TypeScript interfaces to facilitate inter-component communication (e.g. DataSource > Engine > Client).
+
+	**Time Taken:** ~16 Hours
 
 	**Work to be Completed:** 
 
-	**Estimated Time:**
+	- Update client to process incoming flight data.
+	- Add flight select or to client.
+	- Design and implement client/server WebSocket protocol.
+
+	**Estimated Time:** 20+ Hours
 
  - **Christian Skinner**
 
