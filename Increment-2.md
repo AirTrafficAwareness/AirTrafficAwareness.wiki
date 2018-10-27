@@ -40,11 +40,7 @@ Our prioritized features are to determine potential collisions with other aircra
 
 Unit test design and testing is TBD after increment 2. This increment will be focused on turning raw data into the required metrics needed for the application UI. As well as application Architecture
 
-#### Tondi:
-#### Merwan:
-#### Cameron: 
-#### Christian: 
-
+Work will continue on the client app, adding a flight/airplane selector to allow the user to specify the airplane of interest. The client will communicate with the server using WebSockets.
 
 ### Burndown chart: 
 
@@ -63,6 +59,22 @@ Due to the nature of FlightXML API, most airplanes are not updated every second,
 ### Existing Services/REST API
 
 We will be using Flight Aware’s API the FlightXML2.0. This package allows for us to pull ADS-B and MLAT live data from all aircrafts in US airspace. This includes position, speed, flight details and other flight information. The API will allow us to locate all flights within a chosen distance from a specified location. This will be used in the simulation of our product, which will allow us to show the client the performance of our application in flight (we cannot show a live simulation since this would require two pilots and planes flying in close proximity).
+
+
+### Client App
+
+The client app is just a working prototype at this point, but it accurately reflects the desired end product. Currently, the client does not connected to the server, but once connected it will update flight paths in real time.
+
+The client app is built with the Ionic framework using SVG for rendering the UI.
+
+### Server
+
+The server is responsible for gathering flight data and calculating flight traffic. Flight data can come from either Flight Aware, or Dump1090 running on a Raspberry PI pulling ADS-B data. Flight traffic is calculated using our TCAS Engine. 
+
+The server uses generic interfaces to handle inter-component communication. This allows us to replace any component with a new implementation without causing breakage (e.g. the engine can be fed by either dump1090 or flight aware).
+
+The server is build with NodeJS, TypeScript, ExpressJS, and WebSockets.
+
 ### Detail Design of Features:
 
 #### Wireframe
