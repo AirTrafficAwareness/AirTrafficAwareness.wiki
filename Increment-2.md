@@ -43,6 +43,7 @@ Unit test design and testing is TBD after increment 2. This increment will be fo
 Work will continue on the client app, adding a flight/airplane selector to allow the user to specify the airplane of interest. The client will communicate with the server using WebSockets.
 
 ### Burndown chart: 
+![Burndown chart](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/burndown%20increment2.png)
 
 ## Second Increment Report
 ### Simulation:
