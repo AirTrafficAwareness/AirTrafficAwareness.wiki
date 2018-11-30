@@ -1,4 +1,4 @@
-# Project Increment 2
+# Project Increment 3
 
 ## Traffic Collision Avoidance System
 
@@ -36,7 +36,7 @@ We have decided to create a hybrid application through ionic. This allows for mo
 
 Our prioritized features are to determine potential collisions with other aircrafts and warn the user based on which zone they’re in (watch, warn, and danger). This will be an hybrid app used with an ADS-B ground station and potentially any ADSB-Out receiver . During the first interval we successfully built two Ground Stations and have pulled useful flight data from the Ground Station and the Flight Aware API for processing. During the second interval we successfully built the individual components of the application (Client, server, engine, simulation, dump1090). For final iteration we are going connect each component and iterate through builds until we are satisfied with the application.
 
-### Schedule for Increment 3 – ends 11/30:
+### Schedule for Final Sprint – ends 12/07:
 
 Unit test design and testing is TBD after increment 2. This increment will be focused on turning raw data into the required metrics needed for the application UI. As well as application Architecture
 
