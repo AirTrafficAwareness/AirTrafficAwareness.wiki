@@ -126,13 +126,17 @@ There will be ground stations that will either send real data or simulated data 
 
  - **Christian Skinner**
 
-	**Work Completed:** Created engine for processing the data coming in. Currently gathers distances the airplanes are from the users airplane. First failed implementation was a KD Graph for gathering the distances/ location to map to pixel/ zone the plane is flying in, It was a little to complex to implement although time complexity is O(log)n which scales very nicely. With more thought, realized simplicity is better right now so it was moved to using the haversine formula O(n) to get the distances between 2 points (latlong). Researched/uncompleted mapping latlong to pixel.
+	**Work Completed:**
+	- Implement test cases for Engine
+	- Research/Investigate design methods for collision prediction
+	- Implement collision prediction
+	**Time Taken:** ~22
 
-	**Time Taken:** 15 hours
+	**Work to be Completed:** 
+	- Finish collision prediction
+	- Write test cases for collision prediction
 
-	**Work to be Completed:** Finish up mapping latlong to pixels, Start/Finish Predictive crash's and crash avoidance for the system. Add mocha unit tests for the engine to prove functionality is correct.
-
-	**Estimated Time:** 20-30 hours
+	**Estimated Time:** 20
 
  - **Merwan Abdelmajeed**
 
