@@ -78,8 +78,8 @@ The server is build with NodeJS, TypeScript, ExpressJS, and WebSockets.
 
 ### Detail Design of Features:
 
-#### Wireframe
-![simulated data](https://github.com/clszz6/CS551_Project_11/blob/master/UI%20Design/SimulatedData@2x.gif?raw=true)
+#### Screenshot
+![simulated data](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Iteration3UI.gif?raw=true)
 
 #### Class Diagram
 ![class diagram](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/class%20diagram.png)
