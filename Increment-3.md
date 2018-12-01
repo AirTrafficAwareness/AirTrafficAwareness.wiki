@@ -82,7 +82,7 @@ The server is build with NodeJS, TypeScript, ExpressJS, and WebSockets.
 ![simulated data](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/Iteration3UI.gif?raw=true)
 
 #### Class Diagram
-![class diagram](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/class%20diagram.png)
+![class diagram](https://github.com/clszz6/CS551_Project_11/blob/master/screenshots/ServerClassDiagram.png?raw=true)
 
 
 #### Sequence
