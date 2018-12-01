@@ -100,8 +100,8 @@ There will be ground stations that will either send real data or simulated data 
  - **Tonderai Kambarami**
 
 	**Work Completed:** 
-                            - Continue to work on Flight aware test cases 
-                            - build component to simulate FlightAware data
+- Continue to work on Flight aware test cases 
+- build component to simulate FlightAware data
 
 	**Time Taken:** 10 hours 
 
