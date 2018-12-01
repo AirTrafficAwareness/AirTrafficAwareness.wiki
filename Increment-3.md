@@ -99,9 +99,11 @@ There will be ground stations that will either send real data or simulated data 
 
  - **Tonderai Kambarami**
 
-	**Work Completed:** Created 5 dummy flight plans and collected simulation input data points. Created the server side component which reads the simulation data from file and sends the json airplane objects to the engine in sequence. 
+	**Work Completed:** 
+                            - Continue to work on Flight aware test cases 
+                            - build component to simulate FlightAware data
 
-	**Time Taken:** 7 hours 
+	**Time Taken:** 10 hours 
 
 	**Work to be Completed**: 
 
