@@ -131,13 +131,13 @@ There will be ground stations that will either send real data or simulated data 
 	- Research/Investigate design methods for collision prediction
 	- Implement collision prediction
 
-	**Time Taken:** ~22
+	**Time Taken:** ~22 hours
 
 	**Work to be Completed:** 
 	- Finish collision prediction
 	- Write test cases for collision prediction
 
-	**Estimated Time:** 20
+	**Estimated Time:** 20 hours
 
  - **Merwan Abdelmajeed**
 
