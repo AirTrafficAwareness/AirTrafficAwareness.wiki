@@ -90,6 +90,11 @@ The server is build with NodeJS, TypeScript, ExpressJS, and WebSockets.
 The project is a hybrid application used for both android and ios mobile devices. We are going with the ionic framework because it is open sourced and it quickly growing meaning there will be a lot of resources to help us through the project.
 There will be ground stations that will either send real data or simulated data which will then be read into the engine and then and transferred to the front end.
 
+### Deployment
+
+We will not be putting our service onto Heroku because we plan to continue on with the development of this application after this class is done, and are not ready to release it yet.
+
+
 ### Project Management
 
  - **Tonderai Kambarami**
