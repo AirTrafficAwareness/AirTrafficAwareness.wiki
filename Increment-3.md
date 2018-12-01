@@ -110,19 +110,19 @@ There will be ground stations that will either send real data or simulated data 
  - **Cameron Knight**
 
 	**Work Completed:**
-	- Built working client side prototype. Added to existing Ionic app, uses SVG for graphics and MouseEvents to simulate flight paths.
-	- Created framework for server components. TypeScript driven NodeJS server, uses ExpressJS and WebSockets for client communication.
-	- Designed TypeScript interfaces to facilitate inter-component communication (e.g. DataSource > Engine > Client).
+	- Connected client and server.
+	- Added additional UI Features (Heading orientation, pop-up airplane info--details view).
+	- Assisted with test case specs.
+	- Misc. code clean up and refactoring.
 
-	**Time Taken:** ~16 Hours
+	**Time Taken:** ~26 Hours
 
 	**Work to be Completed:** 
 
-	- Update client to process incoming flight data.
-	- Add flight select or to client.
-	- Design and implement client/server WebSocket protocol.
+	- Finalize Airplane detail view.
+	- Design/implement client-side interface for predictive warning system.  
 
-	**Estimated Time:** 20+ Hours
+	**Estimated Time:** 15+ Hours
 
  - **Christian Skinner**
 
